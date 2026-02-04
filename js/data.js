@@ -96,3 +96,26 @@ let advantages = [
 ]
 
 // Opret dit dataobjekt til footerens indhold herunder
+
+let footer = {
+    headline: "Easy Camper",
+    slogan: "When Passion Meets Comfort.",
+    lists: [
+        {
+            headline: "Discover the Network",
+            links: ["Where to shop", "Tour Guided", "Our Tours", "About Us"]
+        },
+        {
+            headline: "Become a Manager",
+            links: ["Join your Pairing", "Offer your Service", "Are you a guide?"]
+        },
+        {
+            headline: "Assistance",
+            links: ["Support Center", "FAQs", "Cancallation Options", "Reliablity and Sequrity"]
+        }
+    ],
+    legals: {
+        copyright: "EazyCamper. All rights reserved.",
+        links: ["About", "Site Map", "Terms", "Privacy Policy", "Teams"]
+    }
+}

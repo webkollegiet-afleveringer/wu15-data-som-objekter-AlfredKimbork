@@ -1,0 +1,29 @@
+.facilities {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 3rem 1.5fr 2rem 1fr 1rem;
+    column-gap: 2rem;
+}
+
+.facilities__heading {
+    grid-column: 1 / -1;
+}
+
+.facility__card {
+    grid-row: span 4;
+
+    display: grid;
+    grid-template-rows: subgrid;
+}
+
+.facilities .card__content {
+    grid-row: span 3;
+
+    display: grid;
+    grid-template-rows: subgrid;
+    gap: 1rem;
+}
+
+.__icon {
+    align-self: center;
+}

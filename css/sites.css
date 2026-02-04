@@ -1,0 +1,31 @@
+.sites {
+    display: flex;
+    gap: 2.5rem;
+}
+
+.sites__header {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding-right: 2rem;
+}
+
+.sites__heading {
+    font-size: 2.25rem;
+}
+
+.sites__card {
+    flex: 0 0 20%;
+    max-height: 30rem;
+
+    display: flex;
+    flex-direction: column;
+    gap: .25rem;
+}
+
+
+.sites .__banner {
+    aspect-ratio: 1 / 2;
+    object-fit: cover;
+    /* height: 80%; */
+}
